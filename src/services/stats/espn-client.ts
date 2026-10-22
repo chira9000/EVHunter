@@ -150,7 +150,7 @@ export async function fetchEspnTeamForm(
 ): Promise<TeamForm | null> {
   const config = ESPN_SPORT[sport];
   if (!config) return null;
-  const { path, league } = config;
+  const { path } = config;
   const teamsRes = await fetch(
     `https://site.api.espn.com/apis/site/v2/sports/${path}/teams`,
     { signal: AbortSignal.timeout(12_000) }

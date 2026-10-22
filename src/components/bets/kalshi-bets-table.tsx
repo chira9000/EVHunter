@@ -125,7 +125,20 @@ export function KalshiBetsTable({ bets }: { bets: KalshiBet[] }) {
         role="region"
         aria-label="Kalshi best bets"
       >
-        <table className="w-full min-w-[1040px] border-collapse text-sm">
+        <table className="w-full min-w-[1168px] table-fixed border-collapse text-sm">
+          <colgroup>
+            <col className="w-10" />
+            <col className="w-14" />
+            <col className="w-24" />
+            <col className="w-[160px]" />
+            <col className="w-[200px]" />
+            <col className="w-20" />
+            <col className="w-20" />
+            <col className="w-[200px]" />
+            <col className="w-20" />
+            <col className="w-20" />
+            <col className="w-24" />
+          </colgroup>
           <thead className="sticky top-0 z-10 bg-background">
             <tr className="border-b border-border text-left text-xs uppercase tracking-wider text-muted-foreground">
               {columns.map((c) => (
@@ -157,10 +170,10 @@ export function KalshiBetsTable({ bets }: { bets: KalshiBet[] }) {
                     {bet.betType === "player_prop" ? "Prop" : "ML"}
                   </td>
                   <td className="px-3 py-2 font-medium">{bet.sport}</td>
-                  <td className="px-3 py-2 max-w-[160px] truncate font-medium">
+                  <td className="px-3 py-2 truncate font-medium">
                     {bet.playerName ?? bet.selection}
                   </td>
-                  <td className="px-3 py-2 max-w-[200px] truncate text-muted-foreground">
+                  <td className="px-3 py-2 truncate text-muted-foreground">
                     {bet.betType === "player_prop"
                       ? `${bet.line}+ ${bet.statType}`
                       : bet.matchup}
