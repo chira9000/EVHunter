@@ -2,11 +2,11 @@
   "crons": [
     {
       "path": "/api/cron/odds",
-      "schedule": "*/15 * * * *"
+      "schedule": "0 11 * * *"
     },
     {
       "path": "/api/cron/kalshi-settle",
-      "schedule": "0 * * * *"
+      "schedule": "0 12 * * *"
     }
   ]
 }
